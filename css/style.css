@@ -1277,6 +1277,8 @@ a:focus-visible {
           transform: translateY(0.75rem);
   -webkit-animation: worksDetailFadeIn 0.6s ease forwards;
           animation: worksDetailFadeIn 0.6s ease forwards;
+  background-color: #fff;
+  padding: 0.9375rem;
 }
 .works-detail__item.is-added {
   -webkit-animation: worksDetailFadeIn 0.6s ease forwards;
@@ -1327,7 +1329,9 @@ a:focus-visible {
   padding-top: 1rem;
 }
 .works-detail__body-text {
-  margin-top: 0.25rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
 }
 .works-detail__title {
   font-size: 1.125rem;
@@ -1336,6 +1340,7 @@ a:focus-visible {
   color: #3a352e;
   -webkit-transition: color 0.3s ease;
   transition: color 0.3s ease;
+  padding-left: 1.25rem;
 }
 @media (max-width: 768px) {
   .works-detail__title {
@@ -1354,6 +1359,9 @@ a:focus-visible {
   .works-detail__role {
     font-size: 0.75rem;
   }
+}
+.works-detail__description {
+  padding: 1.25rem 0.3125rem;
 }
 .works-detail__more {
   display: -webkit-box;

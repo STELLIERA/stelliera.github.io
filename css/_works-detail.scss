@@ -92,6 +92,8 @@
         opacity: 0;
         transform: translateY(rem(12));
         animation: worksDetailFadeIn 0.6s ease forwards;
+        background-color: #fff;
+        padding: rem(15);
 
         // JSで動的に追加した項目にも同じ演出をつける
         &.is-added {
@@ -146,7 +148,8 @@
     }
 
     &__body-text {
-        margin-top: rem(4);
+        //margin-top: rem(4);
+        display: flex;
     }
 
     &__title {
@@ -155,6 +158,7 @@
         line-height: 1.4;
         color: $color-text;
         transition: color 0.3s ease;
+        padding-left: rem(20);
 
         @media (max-width: $breakpoint-sp) {
             font-size: rem(16);
@@ -175,6 +179,9 @@
         }
     }
 
+    &__description{
+        padding: rem(20) rem(5);
+    }
     // ------------------------------------------------------
     // もっと見るボタン
     // ------------------------------------------------------
