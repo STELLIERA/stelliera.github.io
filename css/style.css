@@ -408,7 +408,6 @@ a:focus-visible {
   color: #402828;
   margin: 0 0 1.25rem;
   padding-bottom: 1.25rem;
-  border-bottom: 1px solid rgba(64, 40, 40, 0.18);
 }
 .price-detail__group {
   margin-top: 2.125rem;
@@ -418,9 +417,12 @@ a:focus-visible {
 }
 .price-detail__group-title {
   font-family: "Zen Old Mincho", serif;
-  font-size: 1rem;
+  font-size: 1.125rem;
+  font-weight: 700;
   color: #402828;
   margin: 0 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(64, 40, 40, 0.18);
 }
 .price-detail__group-note {
   font-size: 0.8125rem;

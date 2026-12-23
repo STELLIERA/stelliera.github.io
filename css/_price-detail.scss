@@ -144,7 +144,6 @@
     color: $main-color;
     margin: 0 0 rem(20);
     padding-bottom: rem(20);
-    border-bottom: 1px solid rgba($main-color, .18);
   }
 
   &__group {
@@ -157,9 +156,12 @@
 
   &__group-title {
     font-family: $main-font;
-    font-size: rem(16);
+    font-size: rem(18);
+    font-weight: 700;
     color: $main-color;
     margin: 0 0 rem(12);
+    padding-bottom: rem(4 );
+    border-bottom: 1px solid rgba($main-color, .18);
   }
 
   &__group-note {
